@@ -1,0 +1,9 @@
+{
+  "name": "Juri's 30 Day",
+  "short_name": "Juri 30",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF3F6",
+  "theme_color": "#E8879F",
+  "icons": []
+}
